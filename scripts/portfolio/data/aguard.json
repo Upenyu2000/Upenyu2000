@@ -1,0 +1,56 @@
+{
+ "Everyday card payment": {
+  "amount": 42.0,
+  "risk_score": 9,
+  "risk_level": "low",
+  "decision": "approve",
+  "components": {
+   "ml_anomaly": 34,
+   "behavioural_profile": 3,
+   "identity_graph": 0,
+   "consortium_intelligence": 0,
+   "aml_sanctions": 0
+  },
+  "top_factors": [
+   "account_age_days",
+   "device_reputation",
+   "ip_risk"
+  ]
+ },
+ "New payee + new device": {
+  "amount": 2400.0,
+  "risk_score": 68,
+  "risk_level": "high",
+  "decision": "review",
+  "components": {
+   "ml_anomaly": 41,
+   "behavioural_profile": 82,
+   "identity_graph": 88,
+   "consortium_intelligence": 92,
+   "aml_sanctions": 35
+  },
+  "top_factors": [
+   "behavior_deviation",
+   "beneficiary_risk",
+   "device_reputation"
+  ]
+ },
+ "Sanctions hit": {
+  "amount": 6900.0,
+  "risk_score": 67,
+  "risk_level": "high",
+  "decision": "block",
+  "components": {
+   "ml_anomaly": 48,
+   "behavioural_profile": 25,
+   "identity_graph": 85,
+   "consortium_intelligence": 100,
+   "aml_sanctions": 100
+  },
+  "top_factors": [
+   "account_age_days",
+   "aml_risk",
+   "blacklist_confidence"
+  ]
+ }
+}

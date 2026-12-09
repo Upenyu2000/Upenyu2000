@@ -1,0 +1,83 @@
+{
+ "models": [
+  {
+   "make": "Tesla",
+   "model": "Model Y",
+   "registrations": 44038
+  },
+  {
+   "make": "Tesla",
+   "model": "Model 3",
+   "registrations": 32520
+  },
+  {
+   "make": "Nissan",
+   "model": "Leaf",
+   "registrations": 13606
+  },
+  {
+   "make": "Tesla",
+   "model": "Model S",
+   "registrations": 7795
+  },
+  {
+   "make": "Chevrolet",
+   "model": "Bolt EV",
+   "registrations": 6780
+  }
+ ],
+ "counties": [
+  {
+   "county": "King",
+   "make": "Tesla",
+   "cars": 50109
+  },
+  {
+   "county": "Snohomish",
+   "make": "Tesla",
+   "cars": 12815
+  },
+  {
+   "county": "King",
+   "make": "Nissan",
+   "cars": 7008
+  },
+  {
+   "county": "Pierce",
+   "make": "Tesla",
+   "cars": 6829
+  },
+  {
+   "county": "King",
+   "make": "Chevrolet",
+   "cars": 6246
+  }
+ ],
+ "cities": [
+  {
+   "city": "Seattle",
+   "make": "Tesla",
+   "cars": 12854
+  },
+  {
+   "city": "Bellevue",
+   "make": "Tesla",
+   "cars": 6207
+  },
+  {
+   "city": "Redmond",
+   "make": "Tesla",
+   "cars": 4358
+  },
+  {
+   "city": "Bothell",
+   "make": "Tesla",
+   "cars": 4029
+  },
+  {
+   "city": "Sammamish",
+   "make": "Tesla",
+   "cars": 3731
+  }
+ ]
+}

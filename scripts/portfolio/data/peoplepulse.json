@@ -1,0 +1,54 @@
+{
+ "rows": 1470,
+ "columns": 35,
+ "attrition_rate": 0.16122448979591836,
+ "metrics": {
+  "Accuracy": 0.7934782608695652,
+  "Precision": 0.41414141414141414,
+  "Recall": 0.6949152542372882,
+  "F1": 0.5189873417721519,
+  "ROC AUC": 0.8164664582304866
+ },
+ "top_coefficients": [
+  [
+   "JobRole_Research Director",
+   -1.2475823244760162
+  ],
+  [
+   "JobRole_Laboratory Technician",
+   1.0152408178055463
+  ],
+  [
+   "JobRole_Sales Representative",
+   1.0112931963047687
+  ],
+  [
+   "BusinessTravel_Non-Travel",
+   -0.9714729727359236
+  ],
+  [
+   "JobRole_Healthcare Representative",
+   -0.9313437036140929
+  ],
+  [
+   "OverTime_No",
+   -0.8742234985371111
+  ],
+  [
+   "BusinessTravel_Travel_Frequently",
+   0.8306932634795015
+  ],
+  [
+   "OverTime_Yes",
+   0.7855038996669557
+  ],
+  [
+   "JobRole_Human Resources",
+   0.648852642291362
+  ],
+  [
+   "JobLevel",
+   0.6101423917963186
+  ]
+ ]
+}

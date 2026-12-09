@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+scripts/runs/raytracing/raytracing-live.gif
+_preview.html

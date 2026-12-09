@@ -1,0 +1,60 @@
+{
+ "incidents": [
+  {
+   "case_id": "CASE-001",
+   "title": "Brute force and lateral movement",
+   "severity": "Critical",
+   "status": "Contained"
+  },
+  {
+   "case_id": "CASE-002",
+   "title": "Ransomware simulation",
+   "severity": "Critical",
+   "status": "Closed"
+  },
+  {
+   "case_id": "CASE-003",
+   "title": "Credential dumping behaviour",
+   "severity": "High",
+   "status": "Contained"
+  },
+  {
+   "case_id": "CASE-004",
+   "title": "Insider data exfiltration",
+   "severity": "High",
+   "status": "Investigating"
+  },
+  {
+   "case_id": "CASE-005",
+   "title": "Macro to command-and-control chain",
+   "severity": "Critical",
+   "status": "Closed"
+  }
+ ],
+ "severity_counts": {
+  "Critical": 3,
+  "High": 2
+ },
+ "attack_techniques": 8,
+ "vendor": {
+  "name": "NimbusHR Cloud",
+  "inherent_risk": 88,
+  "control_score": 58,
+  "residual_risk": 37,
+  "decision": "Conditional Approval",
+  "residual_label": "Moderate",
+  "inherent_label": "Critical"
+ },
+ "identities": 5,
+ "identity_findings": {
+  "Mover retained legacy access": 1,
+  "Leaver account enabled": 1,
+  "MFA missing": 1,
+  "Stale active account": 2,
+  "Privileged account without MFA": 1
+ },
+ "identity_findings_by_severity": {
+  "High": 4,
+  "Critical": 2
+ }
+}
