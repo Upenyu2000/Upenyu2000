@@ -214,7 +214,7 @@ def experience(entries: list[dict], certs: list[str]) -> str:
     top = 230
     s = [label_text(80, 82, "Experience"),
          text(80, 136, "Skills, applied at work", size=44, fill=INK, weight=800, ls=0.3, family=SANS)]
-    body, _ = para(80, 174, "Newest first. The coral chips show the side projects I built during each period.", 1000,
+    body, _ = para(80, 174, "Newest first: what I did, the tools I used, and the side projects I built in each period.", 1000,
                    size=17, lh=26, fill=SLATE, ls=0.4)
     s.append(body)
     line_x, cx = 262, 300
@@ -236,6 +236,11 @@ def experience(entries: list[dict], certs: list[str]) -> str:
         ch, chh = chips(cx + 84, yy, e["skills"], 760, size=12.5)
         b.append(ch)
         yy += chh + 10
+        if e.get("tools"):
+            b.append(text(cx, yy + 17, "TOOLS", size=11, fill=NAVY, weight=700, ls=2.2, family=SANS))
+            ch, chh = chips(cx + 84, yy, e["tools"], 760, size=12.5, fill=NAVY, stroke=NAVY, color=PAPER)
+            b.append(ch)
+            yy += chh + 10
         if e.get("projects"):
             b.append(text(cx, yy + 17, "BUILT", size=11, fill=CORAL, weight=700, ls=2.2, family=SANS))
             ch, chh = chips(cx + 84, yy, e["projects"], 760, size=12.5, stroke=CORAL, color=CORAL, fill=BLUSH)
