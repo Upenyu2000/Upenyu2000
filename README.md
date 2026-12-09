@@ -507,5 +507,3 @@ git clone https://github.com/Upenyu2000/Zimbabwe-Dam-critical-system.git
   &nbsp;
   <a href="https://github.com/Upenyu2000?tab=repositories"><img src="assets/ui/all-repositories.svg" height="58" alt="See all repositories"></a>
 </p>
-
-<p align="center"><sub>Every illustration on this page is drawn in code (<a href="scripts/portfolio">scripts/portfolio</a>); the live-run numbers come from <a href="scripts/runs">scripts/runs</a>.</sub></p>
