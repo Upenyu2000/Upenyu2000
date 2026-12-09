@@ -296,23 +296,30 @@ EXPERIENCE = [
          desc="Investigating suspected benefit fraud end to end: triaging referrals, gathering evidence from banks, "
               "employers and councils, interviewing under caution and building case files.",
          skills=["evidence analysis", "interviews under caution", "case management", "financial enquiries", "report writing"],
+         tools=["Python", "MySQL", "Power BI"],
          projects=["A-Guard", "SentinelForge", "Eagle Eye", "Credit Risk Model", "PeoplePulse", "CycleIQ",
                    "Dream Home Visualizer", "3D Human Reconstruction"]),
     dict(dates="APR 2025 – JAN 2026", role="Claims Handler · Desk Investigator", org="Allied Universal",
          desc="Investigated housing, gadget and pet insurance claims, assessed vehicle damage from photos and video, "
-              "and wrote repair estimates and total-loss valuations.",
-         skills=["claims investigation", "damage assessment", "vehicle valuation", "payment approvals"]),
+              "valued repairs and total losses, and approved payments through the payment system, including vehicle purchases.",
+         skills=["claims investigation", "damage assessment", "repair estimates", "total-loss valuation",
+                 "payment approvals", "vehicle-purchase payments", "material sourcing"],
+         tools=["claims & payment systems", "CAP valuation software", "Glass's Guide"]),
     dict(dates="SEP 2023 – MAR 2025", role="Machine Learning Engineer", org="Cognix",
          desc="Planned and delivered machine-learning projects: timelines and deliverables, budgets, team "
               "coordination and costed client proposals.",
          skills=["ML delivery", "project planning", "budget management", "team leadership", "client proposals"],
+         tools=["Python", "Azure SQL", "AWS S3", "AWS EC2"],
          projects=["Recommendation Engine", "EV Registration Analysis", "Zimbabwe Dam System"]),
     dict(dates="SEP 2024 – JAN 2025", role="Customer Service Representative", org="Foundever",
          desc="Front-line customer support: resolving queries clearly and quickly and keeping accurate records.",
          skills=["clear communication", "problem solving", "accurate records"]),
-    dict(dates="2020 – 2024", role="BSc (Hons) Computer Science", org="Swansea University · Student Ambassador",
-         desc="Computer graphics, machine learning, optimisation and software engineering.",
-         skills=["computer graphics", "machine learning", "optimisation", "Java", "Python"],
+    dict(dates="2020 – 2024", role="BSc (Hons) Computer Science",
+         org="Swansea University · IT Support (Service Desk) · Student Ambassador",
+         desc="Computer graphics, machine learning, optimisation and software engineering, while working in IT "
+              "support on the university's service desk.",
+         skills=["computer graphics", "machine learning", "optimisation", "IT service desk support"],
+         tools=["Java", "Python"],
          projects=["Ray Tracer", "LastBiscuit", "Object Recognition", "Human Skeleton Analysis", "Hydrostatic Bearing"]),
 ]
 
