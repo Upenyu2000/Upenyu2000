@@ -1,0 +1,28 @@
+Biscuits Left - Barrel 1: 6
+Biscuits Left - Barrel 2: 8
+Player Turn: 1
+Choose a barrel: barrel1 (one), barrel2 (two), or both (both), or skip turn (skip)? two
+How many biscuits are you taking? 2
+Biscuits Left - Barrel 1: 6
+Biscuits Left - Barrel 2: 6
+Player Turn: 2
+Choose a barrel: barrel1 (one), barrel2 (two), or both (both), or skip turn (skip)? both
+How many biscuits are you taking? 3
+Biscuits Left - Barrel 1: 3
+Biscuits Left - Barrel 2: 3
+Player Turn: 1
+Choose a barrel: barrel1 (one), barrel2 (two), or both (both), or skip turn (skip)? one
+How many biscuits are you taking? 1
+Biscuits Left - Barrel 1: 2
+Biscuits Left - Barrel 2: 3
+Player Turn: 2
+Choose a barrel: barrel1 (one), barrel2 (two), or both (both), or skip turn (skip)? two
+How many biscuits are you taking? 1
+Biscuits Left - Barrel 1: 2
+Biscuits Left - Barrel 2: 2
+Player Turn: 1
+Choose a barrel: barrel1 (one), barrel2 (two), or both (both), or skip turn (skip)? both
+How many biscuits are you taking? 2
+Biscuits Left - Barrel 1: 0
+Biscuits Left - Barrel 2: 0
+Winner is player 1

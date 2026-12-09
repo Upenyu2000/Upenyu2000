@@ -1,0 +1,101 @@
+[
+ {
+  "module": "SIEM",
+  "summary": {
+   "records": 5,
+   "successful_logons": 2,
+   "failed_logons": 3,
+   "unique_failure_sources": 1,
+   "findings": 2
+  },
+  "findings": [
+   {
+    "title": "Repeated Windows authentication failures",
+    "severity": "high"
+   },
+   {
+    "title": "Successful logon followed failed attempts",
+    "severity": "high"
+   }
+  ]
+ },
+ {
+  "module": "Active Directory",
+  "summary": {
+   "records": 8,
+   "kerberos_tickets": 5,
+   "rc4_tickets": 3,
+   "lsass_access_events": 1,
+   "ntlm_network_logons": 1,
+   "findings": 4
+  },
+  "findings": [
+   {
+    "title": "Kerberos service tickets used RC4 encryption",
+    "severity": "medium"
+   },
+   {
+    "title": "Burst of Kerberos service-ticket requests",
+    "severity": "high"
+   },
+   {
+    "title": "Process accessed LSASS",
+    "severity": "high"
+   },
+   {
+    "title": "Privileged NTLM network logon correlation",
+    "severity": "high"
+   }
+  ]
+ },
+ {
+  "module": "Azure",
+  "summary": {
+   "records": 2,
+   "public_access_changes": 2,
+   "findings": 2,
+   "azure_cli_available": false
+  },
+  "findings": [
+   {
+    "title": "Public blob access configuration detected",
+    "severity": "high"
+   },
+   {
+    "title": "Public blob access configuration detected",
+    "severity": "high"
+   }
+  ]
+ },
+ {
+  "module": "Phishing",
+  "summary": {
+   "from": "Trusted Brand Billing <billing@trustedbrand.example>",
+   "reply_to": "support@free-mail-example.test",
+   "return_path": "<billing@mailer-example.test>",
+   "spf": "fail",
+   "dkim": "unknown",
+   "dmarc": "fail",
+   "indicators": 11,
+   "findings": 4
+  },
+  "findings": [
+   {
+    "title": "Reply-To domain differs from visible sender",
+    "severity": "high"
+   },
+   {
+    "title": "Envelope sender does not align with visible sender",
+    "severity": "medium"
+   },
+   {
+    "title": "Email authentication control failure",
+    "severity": "high"
+   },
+   {
+    "title": "Message contains clickable URLs",
+    "severity": "medium"
+   }
+  ]
+ }
+]

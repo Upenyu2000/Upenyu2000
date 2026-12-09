@@ -1,0 +1,185 @@
+{
+ "rows": 34758,
+ "total_riders": 3292679,
+ "total_revenue": 15187365.21,
+ "hours": [
+  {
+   "hr": 0,
+   "total_riders": 39130,
+   "revenue": 179718.7,
+   "revenue_rank": 19
+  },
+  {
+   "hr": 1,
+   "total_riders": 24164,
+   "revenue": 111020.36,
+   "revenue_rank": 20
+  },
+  {
+   "hr": 2,
+   "total_riders": 16352,
+   "revenue": 74935.48000000001,
+   "revenue_rank": 21
+  },
+  {
+   "hr": 3,
+   "total_riders": 8174,
+   "revenue": 37347.26,
+   "revenue_rank": 23
+  },
+  {
+   "hr": 4,
+   "total_riders": 4428,
+   "revenue": 20278.72,
+   "revenue_rank": 24
+  },
+  {
+   "hr": 5,
+   "total_riders": 14261,
+   "revenue": 66005.39,
+   "revenue_rank": 22
+  },
+  {
+   "hr": 6,
+   "total_riders": 55132,
+   "revenue": 254307.68000000002,
+   "revenue_rank": 18
+  },
+  {
+   "hr": 7,
+   "total_riders": 154171,
+   "revenue": 712383.29,
+   "revenue_rank": 12
+  },
+  {
+   "hr": 8,
+   "total_riders": 261001,
+   "revenue": 1206927.99,
+   "revenue_rank": 3
+  },
+  {
+   "hr": 9,
+   "total_riders": 159438,
+   "revenue": 736109.62,
+   "revenue_rank": 11
+  },
+  {
+   "hr": 10,
+   "total_riders": 126257,
+   "revenue": 582511.43,
+   "revenue_rank": 14
+  },
+  {
+   "hr": 11,
+   "total_riders": 151320,
+   "revenue": 698488.8,
+   "revenue_rank": 13
+  },
+  {
+   "hr": 12,
+   "total_riders": 184414,
+   "revenue": 851027.86,
+   "revenue_rank": 7
+  },
+  {
+   "hr": 13,
+   "total_riders": 184919,
+   "revenue": 853406.81,
+   "revenue_rank": 6
+  },
+  {
+   "hr": 14,
+   "total_riders": 175652,
+   "revenue": 810021.48,
+   "revenue_rank": 9
+  },
+  {
+   "hr": 15,
+   "total_riders": 183149,
+   "revenue": 845323.51,
+   "revenue_rank": 8
+  },
+  {
+   "hr": 16,
+   "total_riders": 227748,
+   "revenue": 1050840.52,
+   "revenue_rank": 4
+  },
+  {
+   "hr": 17,
+   "total_riders": 336860,
+   "revenue": 1553299.4000000001,
+   "revenue_rank": 1
+  },
+  {
+   "hr": 18,
+   "total_riders": 309772,
+   "revenue": 1428777.28,
+   "revenue_rank": 2
+  },
+  {
+   "hr": 19,
+   "total_riders": 226789,
+   "revenue": 1045875.1100000001,
+   "revenue_rank": 5
+  },
+  {
+   "hr": 20,
+   "total_riders": 164550,
+   "revenue": 758286.5,
+   "revenue_rank": 10
+  },
+  {
+   "hr": 21,
+   "total_riders": 125445,
+   "revenue": 577095.55,
+   "revenue_rank": 15
+  },
+  {
+   "hr": 22,
+   "total_riders": 95612,
+   "revenue": 439426.88,
+   "revenue_rank": 16
+  },
+  {
+   "hr": 23,
+   "total_riders": 63941,
+   "revenue": 293949.59,
+   "revenue_rank": 17
+  }
+ ],
+ "season": [
+  {
+   "season": 3,
+   "riders": 1061129,
+   "revenue": 4875383.71,
+   "avg_price": 4.4917793594306055,
+   "revenue_share_pct": 32.1
+  },
+  {
+   "season": 2,
+   "riders": 918589,
+   "revenue": 4236443.11,
+   "avg_price": 4.490340213200272,
+   "revenue_share_pct": 27.89
+  },
+  {
+   "season": 4,
+   "riders": 841613,
+   "revenue": 3873511.87,
+   "avg_price": 4.485746691871456,
+   "revenue_share_pct": 25.5
+  },
+  {
+   "season": 1,
+   "riders": 471348,
+   "revenue": 2202026.52,
+   "avg_price": 4.502494106553513,
+   "revenue_share_pct": 14.5
+  }
+ ],
+ "mix": {
+  "casual": 620017,
+  "registered": 2672662
+ }
+}

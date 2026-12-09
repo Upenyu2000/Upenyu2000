@@ -1,0 +1,82 @@
+{
+ "therapists_loaded": 129,
+ "user": {
+  "therapy_style": [
+   "Cognitive-Behavioral Therapy (CBT)"
+  ],
+  "topics": [
+   "Anxiety"
+  ],
+  "communication_preference": [
+   "Video Calls"
+  ],
+  "session_availability": [
+   "Weekday Evenings"
+  ]
+ },
+ "matches": 5,
+ "top": [
+  {
+   "name": "Dr. Sophia Smith",
+   "score": 1.0,
+   "style": "Cognitive-Behavioral Therapy (CBT)",
+   "topics": [
+    "Anxiety"
+   ],
+   "comm": [
+    "In-Person Sessions",
+    "Text Messaging",
+    "Video Calls"
+   ],
+   "availability": "Weekday Evenings"
+  },
+  {
+   "name": "Dr.  Damian Zimmerman",
+   "score": 1.0,
+   "style": "Cognitive-Behavioral Therapy (CBT)",
+   "topics": [
+    "Anxiety"
+   ],
+   "comm": [
+    "Video Calls"
+   ],
+   "availability": "Weekday Evenings"
+  },
+  {
+   "name": "Dr.  Xavier Cooper",
+   "score": 1.0,
+   "style": "Cognitive-Behavioral Therapy (CBT)",
+   "topics": [
+    "Anxiety"
+   ],
+   "comm": [
+    "Video Calls"
+   ],
+   "availability": "Weekday Evenings"
+  },
+  {
+   "name": "Dr. Xavier Cooper",
+   "score": 1.0,
+   "style": "Cognitive-Behavioral Therapy (CBT)",
+   "topics": [
+    "Anxiety"
+   ],
+   "comm": [
+    "Video Calls"
+   ],
+   "availability": "Weekday Evenings"
+  },
+  {
+   "name": "Dr. Quentin Hansen",
+   "score": 1.0,
+   "style": "Cognitive-Behavioral Therapy (CBT)",
+   "topics": [
+    "Anxiety"
+   ],
+   "comm": [
+    "Video Calls"
+   ],
+   "availability": "Weekday Evenings"
+  }
+ ]
+}
